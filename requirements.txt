@@ -1,10 +1,4 @@
-langchain
-langchain-community
-pydantic
-flake8
-transformers
-torch
-accelerate
-sentencepiece
 ollama
 python-dotenv
+pydantic
+flake8
